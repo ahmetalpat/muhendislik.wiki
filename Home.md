@@ -1,5 +1,5 @@
 # Nedir? 
-4 yıl önce başlattığım, Türkiye'deki mühendislik tecrübesinin, mühendis bağlamında dökümante edildiği reposudur. Mühendislere, mühendislerden tavsiyeler, öneriler paylaşılır. Açık kaynaktır, herkes katkıda bulunabilir. 
+4 yıl önce başlayan, ihtiyaca göre şekil alan, yön değiştiren, Türkiye'deki mühendislik tecrübesinin, mühendis bağlamında dökümante edildiği reposudur. Mühendislere, mühendislerden tavsiyeler, öneriler paylaşılır. Açık kaynaktır, herkes katkıda bulunabilir. 
 
 # Ne değildir?
 
